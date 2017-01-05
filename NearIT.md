@@ -1,4 +1,3 @@
-# NearIT
 NearIT allows to engage app users by sending context-aware targeted content.
 ## Recipes
 NearIT allows users to control apps by defining “recipes”, simple rules made of 3 ingredients:
